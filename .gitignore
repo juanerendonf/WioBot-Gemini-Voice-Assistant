@@ -1,0 +1,9 @@
+# Secrets / Local overrides
+secrets.h
+*.local.*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.tmp
