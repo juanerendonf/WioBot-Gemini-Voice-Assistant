@@ -35,9 +35,8 @@ An autonomous, standalone voice-interacting robot companion built on the **Seeed
 ```text
 WioBot-Gemini-Voice-Assistant/
 ├── assets/
-│   ├── wiobot-demo.gif         # Animated preview (Happy Idle <-> Listening)
-│   ├── wiobot-idle-happy.jpg   # Hardware demo: Happy / Idle state
-│   └── wiobot-listening.jpg    # Hardware demo: Listening state
+│   ├── wiobot-idle-happy.gif   # Hardware demo: Happy / Idle state
+│   └── wiobot-listening.gif   # Hardware demo: Listening state
 ├── bot/
 │   └── bot.ino                 # Complete Arduino sketch for Wio Terminal
 ├── .gitignore
