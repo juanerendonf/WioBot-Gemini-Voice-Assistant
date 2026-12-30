@@ -247,7 +247,7 @@ String sendAudioToGemini() {
   size_t totalBytes = WAV_HEADER_SIZE + DATA_SIZE;
   size_t base64Len = 4 * ((totalBytes + 2) / 3);
 
-  String jsonPrefix = "{\"contents\":[{\"parts\":[{\"text\":\"Listen to the audio and reply in English in at most 12 words without special characters. ALWAYS start with one tag: [HAPPY], [SURPRISED], [SAD] or [ANGRY].\"},{\"inlineData\":{\"mimeType\":\"audio/wav\",\"data\":\"";
+  String jsonPrefix = "{\"contents\":[{\"parts\":[{\"text\":\"Listen to the audio, detect the language spoken, and reply in that SAME language in at most 12 words using ONLY basic unaccented ASCII characters (no accents, no tildes, no special symbols). ALWAYS start with one tag: [HAPPY], [SURPRISED], [SAD] or [ANGRY].\"},{\"inlineData\":{\"mimeType\":\"audio/wav\",\"data\":\"";
   String jsonSuffix = "\"}}]}]}";
 
   size_t contentLength = jsonPrefix.length() + base64Len + jsonSuffix.length();

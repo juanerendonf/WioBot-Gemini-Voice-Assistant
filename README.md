@@ -8,7 +8,7 @@ An autonomous, standalone voice-interacting robot companion built on the **Seeed
 
 | Idle / Happy State (`HAPPY`) | Listening State (`LISTENING`) |
 | :---: | :---: |
-| ![WioBot Happy Idle](assets/wiobot-idle-happy.jpg) | ![WioBot Listening](assets/wiobot-listening.jpg) |
+| ![WioBot Happy Idle](assets/wiobot-idle-happy.gif) | ![WioBot Listening](assets/wiobot-listening.gif) |
 | Cyan arched eyes with natural blinking, smooth gaze tracking, and **`Press A to speak`** prompt. | Green concentric eyes with outer audio rings while capturing **3.5 seconds** of voice input. |
 
 ### All Supported Expressions & Feedback
@@ -35,6 +35,7 @@ An autonomous, standalone voice-interacting robot companion built on the **Seeed
 ```text
 WioBot-Gemini-Voice-Assistant/
 ├── assets/
+│   ├── wiobot-demo.gif         # Animated preview (Happy Idle <-> Listening)
 │   ├── wiobot-idle-happy.jpg   # Hardware demo: Happy / Idle state
 │   └── wiobot-listening.jpg    # Hardware demo: Listening state
 ├── bot/
